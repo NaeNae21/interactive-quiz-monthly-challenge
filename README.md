@@ -2,9 +2,7 @@
 
 An interactive personality quiz that determines which Star Wars character you are based on your answers. Built with semantic HTML, CSS, and vanilla JavaScript, this project demonstrates form handling, dynamic scoring logic, and intentional edge-case management.
 
-## Live Demo
-
-[Add your deployed link here]
+This project is not deployed.
 
 ---
 
@@ -12,7 +10,7 @@ An interactive personality quiz that determines which Star Wars character you ar
 
 This quiz presents users with five multiple-choice questions. Each answer corresponds to a specific character value. When the form is submitted:
 
-- The selected answers are collected using the `FormData` API.
+- The selected answers are collected.
 - Scores are dynamically tallied in a JavaScript object.
 - The character with the highest score is determined.
 - Tie logic is handled intentionally to improve user experience.
@@ -54,28 +52,16 @@ Three- or four-way ties are impossible given the scoring constraints. This inten
 - HTML5
 - CSS3
 - JavaScript (ES6+)
-- FormData API
 - DOM manipulation
 
 ---
 
 ## What I Practiced
 
-- Working with `FormData` to collect user input
 - Dynamically constructing and iterating over objects
 - Handling deterministic tie-breaking
 - Improving UX through explicit edge-case handling
 - Writing cleaner, more maintainable JavaScript logic
-
----
-
-## Future Improvements
-
-- Add animations for result reveal
-- Add character images dynamically
-- Store past quiz results in localStorage
-- Add a replay/reset button with smooth transitions
-- Deploy with a shareable result link
 
 ---
 
