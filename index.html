@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main class="quiz-container">
+      <h1>Which Star Wars Character Are You?</h1>
+      <p>Take this simple quiz to find out!</p>
+      <form id="quiz-form">
+        
+        <!-- Question 1 -->
+        <fieldset>
+          <legend>1. What's your greatest strength?</legend>
+          <label><input type="radio" name="q1" value="luke" required /> Bravery</label><br/>
+          <label><input type="radio" name="q1" value="yoda" /> Wisdom</label><br/>
+          <label><input type="radio" name="q1" value="leia" /> Leadership</label><br/>
+          <label><input type="radio" name="q1" value="vader" /> Power</label><br/>
+          <label><input type="radio" name="q1" value="han" /> Charm</label>
+        </fieldset>
+  
+        <!-- Question 2 -->
+        <fieldset>
+          <legend>2. Pick a favorite Star Wars setting:</legend>
+          <label><input type="radio" name="q2" value="vader" required /> Death Star</label><br/>
+          <label><input type="radio" name="q2" value="yoda" /> Dagobah</label><br/>
+          <label><input type="radio" name="q2" value="luke" /> Tatooine</label><br/>
+          <label><input type="radio" name="q2" value="han" /> Millennium Falcon</label><br/>
+          <label><input type="radio" name="q2" value="leia" /> Rebel Base</label>
+        </fieldset>
+  
+        <!-- Question 3 -->
+        <fieldset>
+          <legend>3. How do you approach a challenge?</legend>
+          <label><input type="radio" name="q3" value="leia" required /> With careful planning</label><br/>
+          <label><input type="radio" name="q3" value="yoda" /> With the Force</label><br/>
+          <label><input type="radio" name="q3" value="luke" /> Head-on and fearless</label><br/>
+          <label><input type="radio" name="q3" value="han" /> With a witty comeback and a blaster</label><br/>
+          <label><input type="radio" name="q3" value="vader" /> Crush it with overwhelming strength</label>
+        </fieldset>
+  
+        <!-- Question 4 -->
+        <fieldset>
+          <legend>4. What's your biggest flaw?</legend>
+          <label><input type="radio" name="q4" value="luke" required /> Impatience</label><br/>
+          <label><input type="radio" name="q4" value="han" /> Arrogance</label><br/>
+          <label><input type="radio" name="q4" value="vader" /> Anger</label><br/>
+          <label><input type="radio" name="q4" value="leia" /> Stubbornness</label><br/>
+          <label><input type="radio" name="q4" value="yoda" /> Speaking in riddles</label>
+        </fieldset>
+  
+        <!-- Question 5 -->
+        <fieldset>
+          <legend>5. Choose a side:</legend>
+          <label><input type="radio" name="q5" value="luke" required /> Light Side</label><br/>
+          <label><input type="radio" name="q5" value="vader" /> Dark Side</label><br/>
+          <label><input type="radio" name="q5" value="yoda" /> The will of the Force</label><br/>
+          <label><input type="radio" name="q5" value="han" /> Whatever gets results</label><br/>
+          <label><input type="radio" name="q5" value="leia" /> Rebel Alliance</label>
+        </fieldset>
+  
+        <button type="submit">Reveal My Character</button>
+      </form>
+  
+      <section id="result" style="display: none;">
+        <h2>You Are...</h2>
+        <p id="character-result"></p>
+      </section>
+    </main>
+  </body>
+
+</html>
